@@ -1,0 +1,52 @@
+{
+  "features": [
+    "rel_slow",
+    "burst_slow",
+    "rel_delta",
+    "burst_delta",
+    "rel_theta",
+    "burst_theta",
+    "rel_alpha",
+    "burst_alpha",
+    "rel_sigma",
+    "burst_sigma",
+    "rel_beta",
+    "burst_beta",
+    "delta_beta",
+    "delta_theta",
+    "theta_alpha",
+    "alpha_beta",
+    "sigma_beta",
+    "spectral_entropy",
+    "median_freq",
+    "edge_freq_95",
+    "log_std",
+    "log_peak",
+    "mobility",
+    "complexity",
+    "zero_crossings",
+    "skewness",
+    "kurtosis"
+  ],
+  "stages": [
+    "W",
+    "N1",
+    "N2",
+    "N3",
+    "REM"
+  ],
+  "trained_on": {
+    "sleepedf78": 78,
+    "isruc": 10
+  },
+  "epochs": 204343,
+  "signal": {
+    "fs": 100,
+    "band": [
+      0.3,
+      35.0
+    ],
+    "filter_order": 4,
+    "epoch_sec": 30
+  }
+}

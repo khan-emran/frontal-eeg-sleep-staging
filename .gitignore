@@ -1,0 +1,28 @@
+# Data and model files: never commit the datasets
+/data/
+*.edf
+*.rec
+*.zip
+*.npz
+*.h5
+*.pt
+*.pth
+/results/checkpoints/
+
+# Downloaded papers: publishers' PDFs must not be shared
+/paper/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/results/predictions/

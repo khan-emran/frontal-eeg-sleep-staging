@@ -1,0 +1,18 @@
+# Raw data locations (change these on another computer)
+paths:
+  sleepedf: "D:/BSI Final Project Dataset/Sleep-EDF Expanded/sleep-edfx-1.0.0/sleep-edf-database-expanded-1.0.0/sleep-cassette"
+  isruc: "D:/BSI Final Project Dataset/ISRUC-Sleep/ISRUC-Sleep-III-20261220T150751Z-1-001/ISRUC-Sleep-III"
+  processed: "data/processed"   # relative to the repo root
+
+channels:
+  sleepedf: "EEG Fpz-Cz"
+  isruc: "F3-A2"
+
+signal:
+  fs: 100             # Hz, after resampling
+  band: [0.3, 35.0]   # Hz, zero-phase Butterworth band-pass
+  filter_order: 4
+  epoch_sec: 30
+
+# Wake kept before the first and after the last sleep epoch
+wake_margin_min: 30
